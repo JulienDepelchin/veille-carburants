@@ -13743,3 +13743,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-11-29T10:30:32.515216+00:00,france,e10,7579,1.9212,2.979,Magneux-Haute-Rive (42600),1.775,Lens (62300)
 2026-11-29T10:30:32.515216+00:00,npdc,gazole,458,2.033,2.484,Étaples (62630),1.879,Lillers (62190)
 2026-11-29T10:30:32.515216+00:00,npdc,e10,399,1.9015,2.179,Douai (59500),1.775,Lens (62300)
+2026-11-29T11:00:32.815127+00:00,france,gazole,9333,2.0587,2.649,Roquestéron (06910),1.866,Les Sables-d'Olonne (85180)
+2026-11-29T11:00:32.815127+00:00,france,e10,7562,1.9214,2.979,Magneux-Haute-Rive (42600),1.775,Lens (62300)
+2026-11-29T11:00:32.815127+00:00,npdc,gazole,457,2.032,2.393,Étaples (62630),1.879,Lillers (62190)
+2026-11-29T11:00:32.815127+00:00,npdc,e10,397,1.902,2.179,Douai (59500),1.775,Lens (62300)
