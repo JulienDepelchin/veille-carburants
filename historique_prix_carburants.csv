@@ -13979,3 +13979,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-11-30T14:00:38.332584+00:00,france,e10,7367,1.919,2.921,Soulac-sur-Mer (33780),1.727,Wissembourg (67160)
 2026-11-30T14:00:38.332584+00:00,npdc,gazole,447,2.0321,2.389,Maroilles (59550),1.879,Lillers (62190)
 2026-11-30T14:00:38.332584+00:00,npdc,e10,381,1.8985,2.179,Douai (59500),1.777,Lens (62300)
+2026-11-30T14:30:41.150703+00:00,france,gazole,9197,2.0564,2.649,Roquestéron (06910),1.866,Les Sables-d'Olonne (85180)
+2026-11-30T14:30:41.150703+00:00,france,e10,7354,1.9191,2.921,Soulac-sur-Mer (33780),1.727,Wissembourg (67160)
+2026-11-30T14:30:41.150703+00:00,npdc,gazole,448,2.0318,2.389,Maroilles (59550),1.879,Lillers (62190)
+2026-11-30T14:30:41.150703+00:00,npdc,e10,382,1.8984,2.179,Douai (59500),1.777,Lens (62300)
