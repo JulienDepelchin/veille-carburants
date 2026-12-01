@@ -14191,3 +14191,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-01T15:31:05.187929+00:00,france,e10,7581,1.9136,2.38,Paris (75001),1.727,Wissembourg (67160)
 2026-12-01T15:31:05.187929+00:00,npdc,gazole,462,2.0256,2.389,Maroilles (59550),1.899,Lens (62300)
 2026-12-01T15:31:05.187929+00:00,npdc,e10,398,1.8902,2.179,Grande-Synthe (59760),1.768,Lens (62300)
+2026-12-01T16:01:02.488795+00:00,france,gazole,9345,2.0497,2.649,Roquestéron (06910),1.882,Les Sables-d'Olonne (85180)
+2026-12-01T16:01:02.488795+00:00,france,e10,7585,1.9134,2.38,Paris (75001),1.727,Wissembourg (67160)
+2026-12-01T16:01:02.488795+00:00,npdc,gazole,461,2.0256,2.389,Maroilles (59550),1.899,Lens (62300)
+2026-12-01T16:01:02.488795+00:00,npdc,e10,398,1.89,2.179,Grande-Synthe (59760),1.768,Lens (62300)
