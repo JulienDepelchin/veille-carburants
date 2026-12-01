@@ -14227,3 +14227,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-01T20:01:01.747742+00:00,france,e10,7561,1.9132,2.34,Cestas (33610),1.727,Wissembourg (67160)
 2026-12-01T20:01:01.747742+00:00,npdc,gazole,462,2.0253,2.389,Maroilles (59550),1.915,Dunkerque (59640)
 2026-12-01T20:01:01.747742+00:00,npdc,e10,400,1.8898,2.179,Grande-Synthe (59760),1.768,Liévin (62800)
+2026-12-01T20:31:11.102793+00:00,france,gazole,9321,2.0495,2.649,Roquestéron (06910),1.882,Les Sables-d'Olonne (85180)
+2026-12-01T20:31:11.102793+00:00,france,e10,7561,1.9132,2.34,Cestas (33610),1.727,Wissembourg (67160)
+2026-12-01T20:31:11.102793+00:00,npdc,gazole,462,2.0253,2.389,Maroilles (59550),1.915,Dunkerque (59640)
+2026-12-01T20:31:11.102793+00:00,npdc,e10,400,1.8898,2.179,Grande-Synthe (59760),1.768,Liévin (62800)
