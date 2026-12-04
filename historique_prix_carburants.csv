@@ -14719,3 +14719,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-04T07:30:49.811452+00:00,france,e10,7691,1.9125,2.339,Verrières-en-Anjou (49480),1.697,Saint-Jean-de-Védas (34430)
 2026-12-04T07:30:49.811452+00:00,npdc,gazole,468,2.0213,2.389,Maroilles (59550),1.919,Dunkerque (59640)
 2026-12-04T07:30:49.811452+00:00,npdc,e10,410,1.8884,2.189,Grande-Synthe (59760),1.764,Lens (62300)
+2026-12-04T08:00:48.872505+00:00,france,gazole,9446,2.0445,2.649,Roquestéron (06910),1.798,Nœux-les-Mines (62290)
+2026-12-04T08:00:48.872505+00:00,france,e10,7696,1.9129,2.339,Verrières-en-Anjou (49480),1.697,Saint-Jean-de-Védas (34430)
+2026-12-04T08:00:48.872505+00:00,npdc,gazole,468,2.0213,2.389,Maroilles (59550),1.798,Nœux-les-Mines (62290)
+2026-12-04T08:00:48.872505+00:00,npdc,e10,411,1.889,2.189,Grande-Synthe (59760),1.764,Lens (62300)
