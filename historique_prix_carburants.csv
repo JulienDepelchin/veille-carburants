@@ -14735,3 +14735,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-04T09:30:46.955053+00:00,france,e10,7700,1.9143,2.364,Mionnay (01390),1.697,Saint-Jean-de-Védas (34430)
 2026-12-04T09:30:46.955053+00:00,npdc,gazole,470,2.022,2.389,Maroilles (59550),1.919,Dunkerque (59640)
 2026-12-04T09:30:46.955053+00:00,npdc,e10,412,1.8913,2.189,Grande-Synthe (59760),1.764,Lens (62300)
+2026-12-04T10:00:56.287506+00:00,france,gazole,9450,2.0448,2.649,Roquestéron (06910),1.88,Fumay (08170)
+2026-12-04T10:00:56.287506+00:00,france,e10,7698,1.9145,2.364,Mionnay (01390),1.697,Saint-Jean-de-Védas (34430)
+2026-12-04T10:00:56.287506+00:00,npdc,gazole,470,2.0219,2.389,Maroilles (59550),1.919,Dunkerque (59640)
+2026-12-04T10:00:56.287506+00:00,npdc,e10,411,1.892,2.189,Grande-Synthe (59760),1.764,Lens (62300)
