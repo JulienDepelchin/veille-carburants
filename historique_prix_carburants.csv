@@ -15075,3 +15075,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-06T01:00:18.929480+00:00,france,e10,7608,1.9175,2.347,Mionnay (01390),1.785,Lens (62300)
 2026-12-06T01:00:18.929480+00:00,npdc,gazole,464,2.0213,2.389,Maroilles (59550),1.914,Baralle (62860)
 2026-12-06T01:00:18.929480+00:00,npdc,e10,400,1.897,2.179,Grande-Synthe (59760),1.785,Lens (62300)
+2026-12-06T01:30:14.875268+00:00,france,gazole,9382,2.0436,2.649,Roquestéron (06910),1.896,Noyant-de-Touraine (37800)
+2026-12-06T01:30:14.875268+00:00,france,e10,7608,1.9175,2.347,Mionnay (01390),1.785,Lens (62300)
+2026-12-06T01:30:14.875268+00:00,npdc,gazole,464,2.0213,2.389,Maroilles (59550),1.914,Baralle (62860)
+2026-12-06T01:30:14.875268+00:00,npdc,e10,400,1.897,2.179,Grande-Synthe (59760),1.785,Lens (62300)
