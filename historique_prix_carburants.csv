@@ -15359,3 +15359,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-07T10:00:50.477502+00:00,france,e10,7387,1.9191,2.347,Mionnay (01390),1.788,Lens (62300)
 2026-12-07T10:00:50.477502+00:00,npdc,gazole,453,2.0212,2.389,Maroilles (59550),1.899,Le Touquet-Paris-Plage (62780)
 2026-12-07T10:00:50.477502+00:00,npdc,e10,383,1.9002,2.179,Grande-Synthe (59760),1.788,Lens (62300)
+2026-12-07T10:30:50.381664+00:00,france,gazole,9262,2.0425,2.95,Granville (50400),1.878,Surgères (17700)
+2026-12-07T10:30:50.381664+00:00,france,e10,7384,1.9194,2.347,Mionnay (01390),1.788,Lens (62300)
+2026-12-07T10:30:50.381664+00:00,npdc,gazole,454,2.0216,2.389,Maroilles (59550),1.899,Le Touquet-Paris-Plage (62780)
+2026-12-07T10:30:50.381664+00:00,npdc,e10,383,1.9005,2.179,Grande-Synthe (59760),1.788,Lens (62300)
