@@ -15423,3 +15423,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-07T18:00:50.001287+00:00,france,e10,7418,1.9188,2.329,Verrières-en-Anjou (49480),1.785,Lens (62300)
 2026-12-07T18:00:50.001287+00:00,npdc,gazole,459,2.0186,2.389,Maroilles (59550),1.899,La Gorgue (59253)
 2026-12-07T18:00:50.001287+00:00,npdc,e10,392,1.899,2.179,Grande-Synthe (59760),1.785,Lens (62300)
+2026-12-07T18:30:12.441234+00:00,france,gazole,9248,2.0408,2.649,Roquestéron (06910),1.878,Surgères (17700)
+2026-12-07T18:30:12.441234+00:00,france,e10,7430,1.9187,2.329,Verrières-en-Anjou (49480),1.785,Lens (62300)
+2026-12-07T18:30:12.441234+00:00,npdc,gazole,460,2.0183,2.389,Maroilles (59550),1.899,La Gorgue (59253)
+2026-12-07T18:30:12.441234+00:00,npdc,e10,395,1.899,2.179,Grande-Synthe (59760),1.785,Lens (62300)
