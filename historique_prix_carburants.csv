@@ -15527,3 +15527,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-08T06:00:13.105397+00:00,france,e10,7530,1.918,2.329,Verrières-en-Anjou (49480),1.779,Lens (62300)
 2026-12-08T06:00:13.105397+00:00,npdc,gazole,463,2.0147,2.389,Maroilles (59550),1.886,Cucq (62780)
 2026-12-08T06:00:13.105397+00:00,npdc,e10,408,1.8964,2.179,Grande-Synthe (59760),1.779,Lens (62300)
+2026-12-08T06:30:11.739525+00:00,france,gazole,9280,2.0385,2.649,Roquestéron (06910),1.86,Aujols (46000)
+2026-12-08T06:30:11.739525+00:00,france,e10,7521,1.9181,2.329,Verrières-en-Anjou (49480),1.779,Lens (62300)
+2026-12-08T06:30:11.739525+00:00,npdc,gazole,462,2.0149,2.389,Maroilles (59550),1.886,Cucq (62780)
+2026-12-08T06:30:11.739525+00:00,npdc,e10,407,1.8964,2.179,Grande-Synthe (59760),1.779,Lens (62300)
