@@ -15851,3 +15851,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-09T20:30:18.059438+00:00,france,e10,7651,1.9141,2.979,Magneux-Haute-Rive (42600),1.777,Lens (62300)
 2026-12-09T20:30:18.059438+00:00,npdc,gazole,464,2.002,2.436,Rely (62120),1.829,Lezennes (59260)
 2026-12-09T20:30:18.059438+00:00,npdc,e10,411,1.8924,2.179,Grande-Synthe (59760),1.777,Lens (62300)
+2026-12-09T21:00:13.491766+00:00,france,gazole,9365,2.0237,2.51,Paris (75001),1.817,Surgères (17700)
+2026-12-09T21:00:13.491766+00:00,france,e10,7639,1.9141,2.979,Magneux-Haute-Rive (42600),1.777,Liévin (62800)
+2026-12-09T21:00:13.491766+00:00,npdc,gazole,463,2.002,2.436,Rely (62120),1.829,Lezennes (59260)
+2026-12-09T21:00:13.491766+00:00,npdc,e10,410,1.8924,2.179,Grande-Synthe (59760),1.777,Liévin (62800)
