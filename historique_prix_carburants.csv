@@ -16167,3 +16167,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-11T10:00:54.101580+00:00,france,e10,7684,1.9113,2.972,Savigny-le-Temple (77176),1.775,Beaupréau-en-Mauges (49600)
 2026-12-11T10:00:54.101580+00:00,npdc,gazole,467,1.9839,2.389,Maroilles (59550),1.817,Cucq (62780)
 2026-12-11T10:00:54.101580+00:00,npdc,e10,413,1.8869,2.179,Grande-Synthe (59760),1.777,Lens (62300)
+2026-12-11T10:30:54.342022+00:00,france,gazole,9435,2.0053,2.51,Paris (75001),1.797,Apprieu (38140)
+2026-12-11T10:30:54.342022+00:00,france,e10,7684,1.911,2.972,Savigny-le-Temple (77176),1.775,Beaupréau-en-Mauges (49600)
+2026-12-11T10:30:54.342022+00:00,npdc,gazole,467,1.9831,2.389,Maroilles (59550),1.817,Cucq (62780)
+2026-12-11T10:30:54.342022+00:00,npdc,e10,414,1.8866,2.179,Grande-Synthe (59760),1.777,Lens (62300)
