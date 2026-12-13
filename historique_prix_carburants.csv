@@ -16603,3 +16603,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-13T14:00:14.766665+00:00,france,e10,7576,1.909,2.972,Savigny-le-Temple (77176),1.776,Pont-l'Évêque (14130)
 2026-12-13T14:00:14.766665+00:00,npdc,gazole,461,1.9758,2.389,Maroilles (59550),1.815,Cucq (62780)
 2026-12-13T14:00:14.766665+00:00,npdc,e10,401,1.8843,2.179,Grande-Synthe (59760),1.787,Lens (62300)
+2026-12-13T14:30:14.499812+00:00,france,gazole,9376,1.9945,2.514,Mouthoumet (11330),1.645,Camaret-sur-Mer (29570)
+2026-12-13T14:30:14.499812+00:00,france,e10,7571,1.909,2.972,Savigny-le-Temple (77176),1.776,Pont-l'Évêque (14130)
+2026-12-13T14:30:14.499812+00:00,npdc,gazole,461,1.9758,2.389,Maroilles (59550),1.815,Cucq (62780)
+2026-12-13T14:30:14.499812+00:00,npdc,e10,401,1.8843,2.179,Grande-Synthe (59760),1.787,Lens (62300)
