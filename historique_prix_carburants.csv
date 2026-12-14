@@ -16827,3 +16827,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-14T17:00:18.995091+00:00,france,e10,7498,1.9064,2.979,Magneux-Haute-Rive (42600),1.769,Les Sables-d'Olonne (85340)
 2026-12-14T17:00:18.995091+00:00,npdc,gazole,460,1.9694,2.99,Carvin (62220),1.809,Le Touquet-Paris-Plage (62780)
 2026-12-14T17:00:18.995091+00:00,npdc,e10,401,1.8806,2.179,Grande-Synthe (59760),1.774,Lens (62300)
+2026-12-14T17:30:25.200536+00:00,france,gazole,9314,1.9856,2.99,Carvin (62220),1.781,Les Sables-d'Olonne (85340)
+2026-12-14T17:30:25.200536+00:00,france,e10,7511,1.9061,2.979,Magneux-Haute-Rive (42600),1.769,Les Sables-d'Olonne (85340)
+2026-12-14T17:30:25.200536+00:00,npdc,gazole,460,1.9689,2.99,Carvin (62220),1.809,Le Touquet-Paris-Plage (62780)
+2026-12-14T17:30:25.200536+00:00,npdc,e10,404,1.8802,2.179,Grande-Synthe (59760),1.774,Lens (62300)
