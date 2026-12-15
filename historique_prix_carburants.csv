@@ -16987,3 +16987,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-15T12:00:18.338637+00:00,france,e10,7632,1.9008,2.329,Verrières-en-Anjou (49480),1.753,Montpon-Ménestérol (24700)
 2026-12-15T12:00:18.338637+00:00,npdc,gazole,461,1.9547,2.389,Maroilles (59550),1.794,Douchy-les-Mines (59282)
 2026-12-15T12:00:18.338637+00:00,npdc,e10,407,1.8742,2.179,Grande-Synthe (59760),1.765,La Gorgue (59253)
+2026-12-15T12:30:16.975299+00:00,france,gazole,9385,1.972,2.514,Mouthoumet (11330),1.765,Saint-Martory (31360)
+2026-12-15T12:30:16.975299+00:00,france,e10,7626,1.9005,2.329,Verrières-en-Anjou (49480),1.753,Montpon-Ménestérol (24700)
+2026-12-15T12:30:16.975299+00:00,npdc,gazole,462,1.9539,2.389,Maroilles (59550),1.779,La Madeleine (59110)
+2026-12-15T12:30:16.975299+00:00,npdc,e10,407,1.874,2.179,Grande-Synthe (59760),1.765,La Gorgue (59253)
