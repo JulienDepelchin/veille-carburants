@@ -17267,3 +17267,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-16T21:00:17.835691+00:00,france,e10,7684,1.8946,2.32,Paris (75001),1.746,Abbeville (80100)
 2026-12-16T21:00:17.835691+00:00,npdc,gazole,469,1.9381,2.389,Maroilles (59550),1.769,Villeneuve-d'Ascq (59491)
 2026-12-16T21:00:17.835691+00:00,npdc,e10,413,1.8652,2.159,Grande-Synthe (59760),1.755,Lestrem (62136)
+2026-12-16T21:07:03.431760+00:00,france,gazole,9411,1.9577,2.66,Saverne (67700),1.75,Lherm (31600)
+2026-12-16T21:07:03.431760+00:00,france,e10,7681,1.8946,2.32,Paris (75001),1.746,Abbeville (80100)
+2026-12-16T21:07:03.431760+00:00,npdc,gazole,469,1.9381,2.389,Maroilles (59550),1.769,Villeneuve-d'Ascq (59491)
+2026-12-16T21:07:03.431760+00:00,npdc,e10,413,1.8652,2.159,Grande-Synthe (59760),1.755,Lestrem (62136)
