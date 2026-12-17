@@ -17319,3 +17319,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-17T03:00:16.297941+00:00,france,e10,7721,1.8936,2.32,Paris (75001),1.753,Montpon-Ménestérol (24700)
 2026-12-17T03:00:16.297941+00:00,npdc,gazole,469,1.9366,2.389,Maroilles (59550),1.769,Villeneuve-d'Ascq (59491)
 2026-12-17T03:00:16.297941+00:00,npdc,e10,414,1.8638,2.159,Grande-Synthe (59760),1.755,Lestrem (62136)
+2026-12-17T03:30:14.159130+00:00,france,gazole,9435,1.9553,2.66,Saverne (67700),1.75,Lherm (31600)
+2026-12-17T03:30:14.159130+00:00,france,e10,7721,1.8936,2.32,Paris (75001),1.753,Montpon-Ménestérol (24700)
+2026-12-17T03:30:14.159130+00:00,npdc,gazole,469,1.9366,2.389,Maroilles (59550),1.769,Villeneuve-d'Ascq (59491)
+2026-12-17T03:30:14.159130+00:00,npdc,e10,414,1.8638,2.159,Grande-Synthe (59760),1.755,Lestrem (62136)
