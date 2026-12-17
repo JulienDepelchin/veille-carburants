@@ -17379,3 +17379,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-17T10:00:21.491540+00:00,france,e10,7740,1.8912,2.929,Foncine-le-Haut (39460),1.746,Les Sables-d'Olonne (85340)
 2026-12-17T10:00:21.491540+00:00,npdc,gazole,469,1.93,2.389,Maroilles (59550),1.759,La Madeleine (59110)
 2026-12-17T10:00:21.491540+00:00,npdc,e10,412,1.861,2.159,Grande-Synthe (59760),1.759,La Gorgue (59253)
+2026-12-17T10:30:14.612037+00:00,france,gazole,9463,1.9487,2.514,Mouthoumet (11330),1.723,Salon-de-Provence (13300)
+2026-12-17T10:30:14.612037+00:00,france,e10,7742,1.8909,2.929,Foncine-le-Haut (39460),1.746,Les Sables-d'Olonne (85340)
+2026-12-17T10:30:14.612037+00:00,npdc,gazole,470,1.9295,2.389,Maroilles (59550),1.759,La Madeleine (59110)
+2026-12-17T10:30:14.612037+00:00,npdc,e10,413,1.8608,2.159,Grande-Synthe (59760),1.759,La Gorgue (59253)
