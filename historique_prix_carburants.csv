@@ -17643,3 +17643,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-18T16:30:20.298844+00:00,france,e10,7747,1.886,2.371,Mionnay (01390),1.72,Sanguinet (40460)
 2026-12-18T16:30:20.298844+00:00,npdc,gazole,467,1.9166,2.314,Lens (62300),1.742,La Madeleine (59110)
 2026-12-18T16:30:20.298844+00:00,npdc,e10,411,1.8543,2.179,Grande-Synthe (59760),1.749,Lestrem (62136)
+2026-12-18T17:00:22.745067+00:00,france,gazole,9466,1.9376,2.514,Mouthoumet (11330),1.742,La Madeleine (59110)
+2026-12-18T17:00:22.745067+00:00,france,e10,7746,1.8859,2.371,Mionnay (01390),1.72,Sanguinet (40460)
+2026-12-18T17:00:22.745067+00:00,npdc,gazole,467,1.9165,2.314,Lens (62300),1.742,La Madeleine (59110)
+2026-12-18T17:00:22.745067+00:00,npdc,e10,411,1.8543,2.179,Grande-Synthe (59760),1.749,Lestrem (62136)
