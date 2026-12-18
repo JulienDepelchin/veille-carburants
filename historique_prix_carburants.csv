@@ -17587,3 +17587,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-18T10:30:21.753050+00:00,france,e10,7748,1.8869,2.929,Foncine-le-Haut (39460),1.72,Sanguinet (40460)
 2026-12-18T10:30:21.753050+00:00,npdc,gazole,468,1.9182,2.354,Rely (62120),1.742,La Madeleine (59110)
 2026-12-18T10:30:21.753050+00:00,npdc,e10,412,1.8552,2.179,Grande-Synthe (59760),1.749,Lestrem (62136)
+2026-12-18T11:00:36.663227+00:00,france,gazole,9462,1.9401,2.514,Mouthoumet (11330),1.742,La Madeleine (59110)
+2026-12-18T11:00:36.663227+00:00,france,e10,7751,1.887,2.929,Foncine-le-Haut (39460),1.72,Sanguinet (40460)
+2026-12-18T11:00:36.663227+00:00,npdc,gazole,468,1.9186,2.354,Rely (62120),1.742,La Madeleine (59110)
+2026-12-18T11:00:36.663227+00:00,npdc,e10,414,1.8551,2.179,Grande-Synthe (59760),1.749,Lestrem (62136)
