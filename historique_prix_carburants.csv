@@ -17535,3 +17535,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-18T04:30:18.354815+00:00,france,e10,7731,1.8889,2.929,Foncine-le-Haut (39460),1.742,Abbeville (80100)
 2026-12-18T04:30:18.354815+00:00,npdc,gazole,469,1.9239,2.389,Maroilles (59550),1.749,Villeneuve-d'Ascq (59491)
 2026-12-18T04:30:18.354815+00:00,npdc,e10,414,1.8575,2.179,Grande-Synthe (59760),1.757,Lens (62300)
+2026-12-18T05:00:18.695098+00:00,france,gazole,9446,1.9445,2.514,Mouthoumet (11330),1.749,Villeneuve-d'Ascq (59491)
+2026-12-18T05:00:18.695098+00:00,france,e10,7731,1.8889,2.929,Foncine-le-Haut (39460),1.742,Abbeville (80100)
+2026-12-18T05:00:18.695098+00:00,npdc,gazole,469,1.9238,2.389,Maroilles (59550),1.749,Villeneuve-d'Ascq (59491)
+2026-12-18T05:00:18.695098+00:00,npdc,e10,414,1.8574,2.179,Grande-Synthe (59760),1.757,Lens (62300)
