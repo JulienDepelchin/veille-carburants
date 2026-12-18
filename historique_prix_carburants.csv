@@ -17575,3 +17575,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-18T09:00:21.871847+00:00,france,e10,7751,1.8879,2.929,Foncine-le-Haut (39460),1.72,Sanguinet (40460)
 2026-12-18T09:00:21.871847+00:00,npdc,gazole,468,1.9222,2.389,Maroilles (59550),1.749,Villeneuve-d'Ascq (59491)
 2026-12-18T09:00:21.871847+00:00,npdc,e10,413,1.8564,2.179,Grande-Synthe (59760),1.749,Lestrem (62136)
+2026-12-18T09:30:20.022649+00:00,france,gazole,9464,1.9406,2.514,Mouthoumet (11330),1.742,La Madeleine (59110)
+2026-12-18T09:30:20.022649+00:00,france,e10,7752,1.8872,2.929,Foncine-le-Haut (39460),1.72,Sanguinet (40460)
+2026-12-18T09:30:20.022649+00:00,npdc,gazole,469,1.92,2.389,Maroilles (59550),1.742,La Madeleine (59110)
+2026-12-18T09:30:20.022649+00:00,npdc,e10,413,1.8555,2.179,Grande-Synthe (59760),1.749,Lestrem (62136)
