@@ -17839,3 +17839,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-19T15:30:16.968184+00:00,france,e10,7715,1.8844,2.375,Mionnay (01390),1.72,Sanguinet (40460)
 2026-12-19T15:30:16.968184+00:00,npdc,gazole,467,1.9124,2.314,Lens (62300),1.732,Villeneuve-d'Ascq (59491)
 2026-12-19T15:30:16.968184+00:00,npdc,e10,412,1.8517,2.179,Grande-Synthe (59760),1.756,Lens (62300)
+2026-12-19T16:00:29.060603+00:00,france,gazole,9437,1.9343,2.514,Mouthoumet (11330),1.732,Villeneuve-d'Ascq (59491)
+2026-12-19T16:00:29.060603+00:00,france,e10,7708,1.8845,2.375,Mionnay (01390),1.72,Sanguinet (40460)
+2026-12-19T16:00:29.060603+00:00,npdc,gazole,466,1.9125,2.314,Lens (62300),1.732,Villeneuve-d'Ascq (59491)
+2026-12-19T16:00:29.060603+00:00,npdc,e10,411,1.8517,2.179,Grande-Synthe (59760),1.756,Lens (62300)
