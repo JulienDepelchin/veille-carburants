@@ -18199,3 +18199,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-21T09:00:22.472074+00:00,france,e10,7473,1.8871,2.375,Mionnay (01390),1.737,La Ferté-sous-Jouarre (77260)
 2026-12-21T09:00:22.472074+00:00,npdc,gazole,455,1.9145,2.314,Lens (62300),1.732,Villeneuve-d'Ascq (59491)
 2026-12-21T09:00:22.472074+00:00,npdc,e10,391,1.8552,2.179,Grande-Synthe (59760),1.758,Lillers (62190)
+2026-12-21T09:30:18.785583+00:00,france,gazole,9313,1.9365,2.514,Mouthoumet (11330),1.732,Villeneuve-d'Ascq (59491)
+2026-12-21T09:30:18.785583+00:00,france,e10,7480,1.8874,2.375,Mionnay (01390),1.737,La Ferté-sous-Jouarre (77260)
+2026-12-21T09:30:18.785583+00:00,npdc,gazole,457,1.9148,2.314,Lens (62300),1.732,Villeneuve-d'Ascq (59491)
+2026-12-21T09:30:18.785583+00:00,npdc,e10,392,1.8554,2.179,Grande-Synthe (59760),1.769,Calonne-Ricouart (62470)
