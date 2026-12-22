@@ -18427,3 +18427,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-22T11:40:12.909696+00:00,france,e10,7625,1.8898,2.333,Mionnay (01390),1.743,Caudan (56850)
 2026-12-22T11:40:12.909696+00:00,npdc,gazole,464,1.9175,2.314,Lens (62300),1.736,Villeneuve-d'Ascq (59491)
 2026-12-22T11:40:12.909696+00:00,npdc,e10,408,1.8573,2.179,Grande-Synthe (59760),1.778,Barlin (62620)
+2026-12-22T12:00:20.817692+00:00,france,gazole,9409,1.9373,2.514,Mouthoumet (11330),1.736,Villeneuve-d'Ascq (59491)
+2026-12-22T12:00:20.817692+00:00,france,e10,7623,1.89,2.333,Mionnay (01390),1.743,Caudan (56850)
+2026-12-22T12:00:20.817692+00:00,npdc,gazole,463,1.9176,2.314,Lens (62300),1.736,Villeneuve-d'Ascq (59491)
+2026-12-22T12:00:20.817692+00:00,npdc,e10,406,1.8575,2.179,Grande-Synthe (59760),1.778,Barlin (62620)
