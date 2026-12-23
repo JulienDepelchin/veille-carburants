@@ -18595,3 +18595,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-23T07:30:17.801016+00:00,france,e10,7673,1.8905,2.333,Mionnay (01390),1.761,Languidic (56440)
 2026-12-23T07:30:17.801016+00:00,npdc,gazole,467,1.917,2.314,Lens (62300),1.735,Villeneuve-d'Ascq (59491)
 2026-12-23T07:30:17.801016+00:00,npdc,e10,415,1.8566,2.179,Grande-Synthe (59760),1.778,Sains-en-Gohelle (62114)
+2026-12-23T08:00:20.227587+00:00,france,gazole,9448,1.9367,2.514,Mouthoumet (11330),1.735,Villeneuve-d'Ascq (59491)
+2026-12-23T08:00:20.227587+00:00,france,e10,7688,1.8906,2.333,Mionnay (01390),1.754,La Turballe (44420)
+2026-12-23T08:00:20.227587+00:00,npdc,gazole,468,1.9172,2.314,Lens (62300),1.735,Villeneuve-d'Ascq (59491)
+2026-12-23T08:00:20.227587+00:00,npdc,e10,417,1.8572,2.179,Grande-Synthe (59760),1.772,Saint-Pol-sur-Ternoise (62130)
