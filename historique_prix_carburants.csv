@@ -18607,3 +18607,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-23T09:00:20.953158+00:00,france,e10,7688,1.8909,2.348,Mionnay (01390),1.754,La Turballe (44420)
 2026-12-23T09:00:20.953158+00:00,npdc,gazole,467,1.9172,2.314,Lens (62300),1.735,Villeneuve-d'Ascq (59491)
 2026-12-23T09:00:20.953158+00:00,npdc,e10,417,1.8573,2.179,Grande-Synthe (59760),1.772,Saint-Pol-sur-Ternoise (62130)
+2026-12-23T09:30:20.639085+00:00,france,gazole,9449,1.9374,2.514,Mouthoumet (11330),1.735,Villeneuve-d'Ascq (59491)
+2026-12-23T09:30:20.639085+00:00,france,e10,7693,1.8916,2.349,Verrières-en-Anjou (49480),1.754,La Turballe (44420)
+2026-12-23T09:30:20.639085+00:00,npdc,gazole,467,1.9167,2.314,Lens (62300),1.735,Villeneuve-d'Ascq (59491)
+2026-12-23T09:30:20.639085+00:00,npdc,e10,417,1.8575,2.199,Grande-Synthe (59760),1.772,Saint-Pol-sur-Ternoise (62130)
