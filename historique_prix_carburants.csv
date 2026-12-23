@@ -18555,3 +18555,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-23T02:30:18.960364+00:00,france,e10,7652,1.8904,2.333,Mionnay (01390),1.761,Languidic (56440)
 2026-12-23T02:30:18.960364+00:00,npdc,gazole,467,1.9166,2.314,Lens (62300),1.735,Villeneuve-d'Ascq (59491)
 2026-12-23T02:30:18.960364+00:00,npdc,e10,415,1.8564,2.179,Grande-Synthe (59760),1.778,Sains-en-Gohelle (62114)
+2026-12-23T03:00:20.679602+00:00,france,gazole,9425,1.9369,2.514,Mouthoumet (11330),1.735,Villeneuve-d'Ascq (59491)
+2026-12-23T03:00:20.679602+00:00,france,e10,7652,1.8904,2.333,Mionnay (01390),1.761,Languidic (56440)
+2026-12-23T03:00:20.679602+00:00,npdc,gazole,467,1.9166,2.314,Lens (62300),1.735,Villeneuve-d'Ascq (59491)
+2026-12-23T03:00:20.679602+00:00,npdc,e10,415,1.8564,2.179,Grande-Synthe (59760),1.778,Sains-en-Gohelle (62114)
