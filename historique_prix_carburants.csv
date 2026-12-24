@@ -18891,3 +18891,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-24T17:30:31.371665+00:00,france,e10,7679,1.8962,2.349,Verrières-en-Anjou (49480),1.754,Saint-Molf (44350)
 2026-12-24T17:30:31.371665+00:00,npdc,gazole,461,1.9294,2.878,Lille (59160),1.759,Villeneuve-d'Ascq (59491)
 2026-12-24T17:30:31.371665+00:00,npdc,e10,404,1.8637,2.199,Grande-Synthe (59760),1.774,Haulchin (59121)
+2026-12-24T18:00:19.219402+00:00,france,gazole,9467,1.943,2.878,Lille (59160),1.759,Villeneuve-d'Ascq (59491)
+2026-12-24T18:00:19.219402+00:00,france,e10,7685,1.8961,2.349,Verrières-en-Anjou (49480),1.754,Saint-Molf (44350)
+2026-12-24T18:00:19.219402+00:00,npdc,gazole,462,1.9294,2.878,Lille (59160),1.759,Villeneuve-d'Ascq (59491)
+2026-12-24T18:00:19.219402+00:00,npdc,e10,405,1.8636,2.199,Grande-Synthe (59760),1.774,Haulchin (59121)
