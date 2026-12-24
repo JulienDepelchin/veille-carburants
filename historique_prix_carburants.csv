@@ -18799,3 +18799,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-24T07:00:21.432142+00:00,france,e10,7694,1.8934,2.349,Verrières-en-Anjou (49480),1.754,Saint-Molf (44350)
 2026-12-24T07:00:21.432142+00:00,npdc,gazole,466,1.9207,2.314,Lens (62300),1.759,Villeneuve-d'Ascq (59491)
 2026-12-24T07:00:21.432142+00:00,npdc,e10,409,1.8601,2.199,Grande-Synthe (59760),1.772,Saint-Pol-sur-Ternoise (62130)
+2026-12-24T07:30:35.292243+00:00,france,gazole,9460,1.9389,2.514,Mouthoumet (11330),1.759,Villeneuve-d'Ascq (59491)
+2026-12-24T07:30:35.292243+00:00,france,e10,7690,1.8932,2.349,Verrières-en-Anjou (49480),1.754,Saint-Molf (44350)
+2026-12-24T07:30:35.292243+00:00,npdc,gazole,466,1.9203,2.314,Lens (62300),1.759,Villeneuve-d'Ascq (59491)
+2026-12-24T07:30:35.292243+00:00,npdc,e10,410,1.8598,2.199,Grande-Synthe (59760),1.772,Saint-Pol-sur-Ternoise (62130)
