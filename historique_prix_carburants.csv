@@ -18823,3 +18823,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-24T10:00:20.085353+00:00,france,e10,7707,1.8948,2.349,Verrières-en-Anjou (49480),1.754,Saint-Molf (44350)
 2026-12-24T10:00:20.085353+00:00,npdc,gazole,465,1.9251,2.878,Lille (59160),1.759,Villeneuve-d'Ascq (59491)
 2026-12-24T10:00:20.085353+00:00,npdc,e10,409,1.8617,2.199,Grande-Synthe (59760),1.774,Petite-Forêt (59494)
+2026-12-24T10:30:43.767435+00:00,france,gazole,9480,1.9415,2.878,Lille (59160),1.759,Villeneuve-d'Ascq (59491)
+2026-12-24T10:30:43.767435+00:00,france,e10,7715,1.8952,2.349,Verrières-en-Anjou (49480),1.754,Saint-Molf (44350)
+2026-12-24T10:30:43.767435+00:00,npdc,gazole,465,1.9258,2.878,Lille (59160),1.759,Villeneuve-d'Ascq (59491)
+2026-12-24T10:30:43.767435+00:00,npdc,e10,408,1.8622,2.199,Grande-Synthe (59760),1.774,Petite-Forêt (59494)
