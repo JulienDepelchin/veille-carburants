@@ -18951,3 +18951,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-25T00:16:52.333983+00:00,france,e10,7641,1.8967,2.349,Verrières-en-Anjou (49480),1.754,La Turballe (44420)
 2026-12-25T00:16:52.333983+00:00,npdc,gazole,455,1.9303,2.878,Lille (59160),1.759,Villeneuve-d'Ascq (59491)
 2026-12-25T00:16:52.333983+00:00,npdc,e10,398,1.8644,2.199,Grande-Synthe (59760),1.776,Cucq (62780)
+2026-12-25T00:30:55.296132+00:00,france,gazole,9434,1.9449,2.878,Lille (59160),1.784,Villeneuve-d'Ascq (59491)
+2026-12-25T00:30:55.296132+00:00,france,e10,7665,1.8977,2.349,Verrières-en-Anjou (49480),1.754,La Turballe (44420)
+2026-12-25T00:30:55.296132+00:00,npdc,gazole,455,1.9319,2.878,Lille (59160),1.784,Villeneuve-d'Ascq (59491)
+2026-12-25T00:30:55.296132+00:00,npdc,e10,402,1.8649,2.199,Grande-Synthe (59760),1.771,Favreuil (62450)
