@@ -19255,3 +19255,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-26T11:31:06.630588+00:00,france,e10,7600,1.8993,2.374,Mionnay (01390),1.754,La Turballe (44420)
 2026-12-26T11:31:06.630588+00:00,npdc,gazole,464,1.9324,2.878,Lille (59160),1.784,Villeneuve-d'Ascq (59491)
 2026-12-26T11:31:06.630588+00:00,npdc,e10,405,1.8659,2.199,Grande-Synthe (59760),1.771,Favreuil (62450)
+2026-12-26T12:00:58.514771+00:00,france,gazole,9415,1.9461,2.878,Lille (59160),1.783,Crépand (21500)
+2026-12-26T12:00:58.514771+00:00,france,e10,7588,1.8994,2.374,Mionnay (01390),1.754,La Turballe (44420)
+2026-12-26T12:00:58.514771+00:00,npdc,gazole,464,1.9325,2.878,Lille (59160),1.784,Villeneuve-d'Ascq (59491)
+2026-12-26T12:00:58.514771+00:00,npdc,e10,404,1.8661,2.199,Grande-Synthe (59760),1.771,Favreuil (62450)
