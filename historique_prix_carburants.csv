@@ -19703,3 +19703,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-28T15:00:59.010437+00:00,france,e10,7261,1.9023,2.349,Verrières-en-Anjou (49480),1.749,La Turballe (44420)
 2026-12-28T15:00:59.010437+00:00,npdc,gazole,451,1.9346,2.878,Lille (59160),1.784,Lille (59000)
 2026-12-28T15:00:59.010437+00:00,npdc,e10,376,1.8668,2.199,Grande-Synthe (59760),1.771,Favreuil (62450)
+2026-12-28T15:30:58.599089+00:00,france,gazole,9251,1.9479,2.878,Lille (59160),1.784,Lille (59000)
+2026-12-28T15:30:58.599089+00:00,france,e10,7279,1.9021,2.349,Verrières-en-Anjou (49480),1.749,La Turballe (44420)
+2026-12-28T15:30:58.599089+00:00,npdc,gazole,453,1.9346,2.878,Lille (59160),1.784,Lille (59000)
+2026-12-28T15:30:58.599089+00:00,npdc,e10,381,1.8667,2.199,Grande-Synthe (59760),1.771,Favreuil (62450)
