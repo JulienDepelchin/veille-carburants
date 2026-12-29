@@ -19859,3 +19859,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-29T09:00:57.209818+00:00,france,e10,7457,1.9022,2.349,Verrières-en-Anjou (49480),1.765,Pornic (44210)
 2026-12-29T09:00:57.209818+00:00,npdc,gazole,459,1.9354,2.878,Lille (59160),1.779,Villeneuve-d'Ascq (59491)
 2026-12-29T09:00:57.209818+00:00,npdc,e10,386,1.8673,2.199,Grande-Synthe (59760),1.777,Cucq (62780)
+2026-12-29T09:30:56.423564+00:00,france,gazole,9344,1.9478,2.878,Lille (59160),1.779,Villeneuve-d'Ascq (59491)
+2026-12-29T09:30:56.423564+00:00,france,e10,7477,1.9027,2.349,Verrières-en-Anjou (49480),1.765,Pornic (44210)
+2026-12-29T09:30:56.423564+00:00,npdc,gazole,458,1.9357,2.878,Lille (59160),1.779,Villeneuve-d'Ascq (59491)
+2026-12-29T09:30:56.423564+00:00,npdc,e10,384,1.8675,2.199,Grande-Synthe (59760),1.777,Cucq (62780)
