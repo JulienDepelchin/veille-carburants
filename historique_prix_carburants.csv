@@ -20299,3 +20299,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2026-12-31T12:00:24.203447+00:00,france,e10,7619,1.9055,2.349,Verrières-en-Anjou (49480),1.765,Pornic (44210)
 2026-12-31T12:00:24.203447+00:00,npdc,gazole,453,1.9355,2.878,Lille (59160),1.818,Favreuil (62450)
 2026-12-31T12:00:24.203447+00:00,npdc,e10,380,1.8707,2.199,Grande-Synthe (59760),1.776,Cucq (62780)
+2026-12-31T12:30:36.574822+00:00,france,gazole,9444,1.9445,2.878,Lille (59160),1.808,Fontanil-Cornillon (38120)
+2026-12-31T12:30:36.574822+00:00,france,e10,7618,1.9056,2.349,Verrières-en-Anjou (49480),1.765,Pornic (44210)
+2026-12-31T12:30:36.574822+00:00,npdc,gazole,453,1.9355,2.878,Lille (59160),1.818,Favreuil (62450)
+2026-12-31T12:30:36.574822+00:00,npdc,e10,378,1.871,2.199,Grande-Synthe (59760),1.776,Cucq (62780)
