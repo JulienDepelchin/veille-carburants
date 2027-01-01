@@ -20463,3 +20463,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2027-01-01T07:00:26.556944+00:00,france,e10,7548,1.9055,2.349,Verrières-en-Anjou (49480),1.765,Pornic (44210)
 2027-01-01T07:00:26.556944+00:00,npdc,gazole,449,1.9345,2.878,Lille (59160),1.814,Lestrem (62136)
 2027-01-01T07:00:26.556944+00:00,npdc,e10,372,1.8693,2.199,Grande-Synthe (59760),1.773,Cucq (62780)
+2027-01-01T07:30:26.360915+00:00,france,gazole,9378,1.9441,2.878,Lille (59160),1.796,Salon-de-Provence (13300)
+2027-01-01T07:30:26.360915+00:00,france,e10,7548,1.9055,2.349,Verrières-en-Anjou (49480),1.765,Pornic (44210)
+2027-01-01T07:30:26.360915+00:00,npdc,gazole,449,1.9345,2.878,Lille (59160),1.814,Lestrem (62136)
+2027-01-01T07:30:26.360915+00:00,npdc,e10,372,1.8692,2.199,Grande-Synthe (59760),1.773,Cucq (62780)
