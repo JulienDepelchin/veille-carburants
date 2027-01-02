@@ -20703,3 +20703,7 @@ horodatage_utc,perimetre,carburant,n,prix_moyen,prix_max,station_max,prix_min,st
 2027-01-02T11:00:27.051860+00:00,france,e10,7517,1.906,2.38,Mionnay (01390),1.765,Pornic (44210)
 2027-01-02T11:00:27.051860+00:00,npdc,gazole,446,1.9311,2.878,Lille (59160),1.809,Bapaume (62450)
 2027-01-02T11:00:27.051860+00:00,npdc,e10,369,1.8702,2.199,Grande-Synthe (59760),1.785,Le Touquet-Paris-Plage (62520)
+2027-01-02T11:30:27.925796+00:00,france,gazole,9364,1.9428,2.878,Lille (59160),1.796,Salon-de-Provence (13300)
+2027-01-02T11:30:27.925796+00:00,france,e10,7506,1.9062,2.38,Mionnay (01390),1.765,Pornic (44210)
+2027-01-02T11:30:27.925796+00:00,npdc,gazole,446,1.931,2.878,Lille (59160),1.809,Bapaume (62450)
+2027-01-02T11:30:27.925796+00:00,npdc,e10,368,1.8705,2.199,Grande-Synthe (59760),1.785,Le Touquet-Paris-Plage (62520)
